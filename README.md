@@ -30,7 +30,7 @@ python app.py
 Open http://127.0.0.1:5000 in your browser.
 
 ## Dataset
-`data/news.csv` is the Fake or Real News dataset (6,335 articles; columns `id, title, text, label`),
+`data/news.csv` is the Fake or Real News dataset (6,335 articles, 6,087 used after removing near-empty rows; columns `id, title, text, label`),
 taken from https://github.com/lutzhamel/fake-news (`data/fake_or_real_news.csv`).
 If the file is missing, download it from that repo and save it as `data/news.csv`.
 
