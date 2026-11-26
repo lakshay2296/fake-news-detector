@@ -1,0 +1,26 @@
+{
+  "model": "Logistic Regression",
+  "accuracy": 94.25,
+  "precision_fake": 93.5,
+  "recall_fake": 95.32,
+  "precision_real": 95.06,
+  "recall_real": 93.16,
+  "train_size": 4869,
+  "test_size": 1218,
+  "features": 100000,
+  "comparison": {
+    "Logistic Regression": 94.25,
+    "Linear SVM": 94.83,
+    "Multinomial Naive Bayes": 92.04
+  },
+  "confusion_matrix": [
+    [
+      590,
+      29
+    ],
+    [
+      41,
+      558
+    ]
+  ]
+}
